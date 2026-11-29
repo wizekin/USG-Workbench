@@ -1,0 +1,12 @@
+{
+  "snapshot_id": "46272786053-1",
+  "repository": "wizekin/USG-Workbench",
+  "main_commit_sha": "af9cf4c804317b57f4463f15b463f62b0c6b5423",
+  "external_data_branch": "usg-external-lexical-data",
+  "external_data_branch_sha": "6c21ec992ebafef56c309732fe22eb19d00b2f0b",
+  "workflow_run_id": "46272786053",
+  "workflow_run_attempt": "1",
+  "collected_at": "2026-11-29T14:28:08Z",
+  "collector_contract": "USG-SYSTEM-EVIDENCE-CATALOGUE/0.1.0",
+  "snapshot_policy": "append_only"
+}
