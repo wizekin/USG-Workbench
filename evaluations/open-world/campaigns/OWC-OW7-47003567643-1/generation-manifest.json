@@ -1,0 +1,1389 @@
+{
+  "adaptive_discovery_version": "1.0.0",
+  "adaptive_followup_case_count": 0,
+  "adaptive_history_campaign_count": 3,
+  "cadence": "daily",
+  "diagnostic_case_count": 106,
+  "diagnostic_population": {
+    "by_target": {
+      "phase4-bounded-interpreter": 6,
+      "phase5-bounded-interpreter": 100
+    },
+    "case_count": 106,
+    "created_at": "2026-12-03T00:29:53Z",
+    "importer_version": "1.0.0",
+    "independence_note": "Gold expectations are repository-authored, versioned diagnostic annotations stored separately from execution output. They are independent of the runtime execution path but are not an external third-party human-annotation study.",
+    "manifest_version": "1.0.0",
+    "population": "controlled_diagnostic",
+    "sources": [
+      {
+        "annotation_scope": "bounded USG-INTERPRET/0.1.0 completion status and expression count",
+        "benchmark_id": "usg-interpretation-v0.1.0",
+        "case_count": 6,
+        "path": "benchmarks/phase4-interpretation/v0.1.0/fixtures.json",
+        "sha256": "75a62237fc066f4b1e1f21666bc5bfe3c91bfaac9847dc3056d8d507e7aaf674",
+        "version": "0.1.0"
+      },
+      {
+        "annotation_scope": "simple_transitive_declarative_en_svo_ar_vso_svo",
+        "benchmark_id": "usg-interpretation-v0.2.1-balanced-foundation",
+        "case_count": 100,
+        "path": "benchmarks/phase5-interpretation-v0.2.1/corpus.json",
+        "sha256": "d094d7439e365a5133049bd702aac92053df878a53c330a6cf0fadf24495e764",
+        "version": "0.2.1"
+      }
+    ]
+  },
+  "expected_case_count": 326,
+  "generator_version": "1.0.1",
+  "manifest_version": "1.0.0",
+  "master_seed": "653852b3101c7589f12ce0f3cec019883c2d24f2ed4d2cc740d7df219f981d00",
+  "random_case_count": 220,
+  "random_population": {
+    "case_count": 220,
+    "cases": [
+      {
+        "case_id": "OW-RAND-00000001-A3F418978C",
+        "case_seed": "325a407fc4274cddd28cde95a0a5640c02562633de632879679d456621f774a8",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000002-6E61DFD1C6",
+        "case_seed": "c01e3787f501d7d0b8548899c7353017c59162a587e8a3da669fb1df820db1db",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000003-DA82FD8EA7",
+        "case_seed": "8370ab02f22eeecf9b71d1be09d742a3fa2ef5558b0f61bcc4a653215556cc45",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000004-7504CCD22C",
+        "case_seed": "dbf0f433e9555dcbb1b18dfa962d2326e52211bb1a70eb48c1d3ede3f2df60eb",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000005-9C1A527BB1",
+        "case_seed": "335a19fb5c6a242b064066cca899fb3c626bfddcd2861c19c06ff02a316c9a0c",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000006-C231DE8593",
+        "case_seed": "4dab2b972fed6c2fdc5e6e93528879fec11935b1cb9859d4487fbd3aded13a34",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000007-3143CD7FA2",
+        "case_seed": "4749985da1ea144d7fa97f120a645259ffce7c162d04cea509132e61521b1dea",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000008-0EB4857A97",
+        "case_seed": "117638d02ade7ba22b8677c3970d5c231e66aabed1c8abc29c23dfacade65b0f",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000009-2A72EA7A33",
+        "case_seed": "a9de8425500d7a214c0eca7dcd458f3835c4d1ab8186a7806fce45377a6bf84a",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000010-D569005BC6",
+        "case_seed": "1ee7a8da181b1c52c3961e5d5d45ee8b597461103fe26d8deae669056c8784c4",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000011-30623E0D7D",
+        "case_seed": "73fcb861f2fc5ac64ed331abd9367ed04677fb316c43ce51aea0a871ba28f925",
+        "input_sha256": "21fc9dec45d14a863798ece10e75858713ee3feaf9221acdcc770b2a5737ce85",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000012-6C767A60DD",
+        "case_seed": "411250ceacd350aa83329debdd1cfd37348856e67496579a1707f3285ef323ce",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000013-68D2425974",
+        "case_seed": "73d568d21ce032e169414db520ba8a1abfd77a48874b397d060486f28eeaae79",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000014-9EBD0F37F7",
+        "case_seed": "8c52835fa4c6df7f10d0a23303ef46a22af455d0e7759c4245deaa97a0fda9b1",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000015-3C98398C93",
+        "case_seed": "b406feaf27e93b03d7cc9c41f4491f0fa4ce6270de25d8e99334ca2e2ad91f43",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000016-839BD15572",
+        "case_seed": "7e667da87a394193fff89a46b98bf1a218b007ed78107f8dd87fff82b1a61bf6",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000017-7927745854",
+        "case_seed": "0c119d46988cb46174fb84182d51dd3a716157acbcf793aa79eed3e917c2df30",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000018-747D3E369F",
+        "case_seed": "a779f1fb7d02d997504acb0b656cf366a93e8a66acefed9d40d223aff1fa287e",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000019-96C3F4E914",
+        "case_seed": "19de2fb8204b7efd58dc5d6561abd73e3553d5c87f0b76e56583d0bf6a02c62b",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000020-B9A7CA69FB",
+        "case_seed": "7fb07faa36b1af4ee1f5eeea79f8febb09454fcb16794fb0742bd49833bd980e",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000021-AEBF497A9D",
+        "case_seed": "5eb004e85503f15d79ce155e396b0e1b85b05c896967f44c06a0567e1beaf2d1",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000022-B2A0F0FDE7",
+        "case_seed": "da7eba64fe48112fc1a447064624c1fb8568d81efeac0421ccc80c79b3a4049d",
+        "input_sha256": "42c08b62afb9357967258029d4a25d11bcffd47c631576fe86b66b4fdcec8701",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000023-342BE5E4A8",
+        "case_seed": "83de80ad798d8a8b2d7850e1de88ac87e0c4afae9df823a06b887b9b5bdac75d",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000024-86144153A4",
+        "case_seed": "2a21af1d8387409d3bddbc0b532a3ce0e677afcbcf302f258c756a949a73ae5e",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000025-2FB2000C3A",
+        "case_seed": "952cdeec7d5722144ea8172111269a1f88ba983a5ae5cf3948ff9ac95ecb1aa8",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000026-14DAEE9797",
+        "case_seed": "2bac9bca0a8bb3475d91c9279e4fc2f1c3c7ad963db2c907edf913e8c2b21fd0",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000027-9AA74F7F52",
+        "case_seed": "58c21d3b31c10787c1bde42aab01528b96c1fe7fdb73b906d98dfa93c2cd14f6",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000028-F180561A4B",
+        "case_seed": "6e586314924c88598152dd2fbbd6f128e7ee3835957aac9cb2183dd4a7a397be",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000029-13BE17D8E3",
+        "case_seed": "7a1a0e3ae017ab81af5db60f97e603ce6a5ae1d7caf979c640d6dd931426ac41",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000030-529436586C",
+        "case_seed": "68b85830ac429d61b181cccdd23b4e8de3b97f3a3c030461f40286cf3e0b7105",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000031-0077ABB72C",
+        "case_seed": "8d6952f6521dfc1c0d21806219ed99eaaa4074016e9c9c10a8b0fe514c45821f",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000032-F50E30B19F",
+        "case_seed": "5e2e0203ee7f97d58df83dafc45b73bbeabe8ceafae56464c2642d74ad8308a5",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000033-897A4E7FB2",
+        "case_seed": "369f43b5e9f4dda38a6257ad87797eec8b66622a6d89b5eead529f7b7f02d285",
+        "input_sha256": "0c97736288e37561963590074164d909af2c5a2ac169f62099b628992644a21f",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000034-C18BF91436",
+        "case_seed": "f9dbaf30e295c2a2a99563a211af0cfbc8240e7a71f14998d9b9cbd3763f3a06",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000035-4D6957D8A8",
+        "case_seed": "2dbc5f704f404fac2c5a89f798f5eb8d0a397e77cea830341a83e89c7e14e919",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000036-96BFBADF82",
+        "case_seed": "eefb0c2f06c88ffe83ed4b3a6080b94e152cf1b4691e1b8afef32e7b0c84dba8",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000037-EACCAC9616",
+        "case_seed": "fc47bc269780205dc2642c75526ea66e0966b02b5eda3e5b090696b0f07de304",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000038-7293AA0C8D",
+        "case_seed": "3bd9e52222c756d90b2225e0147ad11f9078cfbc04654b89a26963dd18dcf7ff",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000039-550F5B2A7D",
+        "case_seed": "ac3914a2b3d294e58cd576ab6b25eb116cb9f2fdd414c3d61a39e3933dcd515a",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000040-7E9B7DB22F",
+        "case_seed": "f05451540e0f6687e4b9610a3946e234d1d2a39ebf62e7b4780033dafaeda435",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000041-55F722C943",
+        "case_seed": "fce3e82cabc08aaeeaa7f6e95b1144d33aeb85b6f017a4ba033e39530de92b7b",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000042-8CEB2F2A2C",
+        "case_seed": "aee4fd26b059217ad89f71bb9d0e7d12cf5e5ae65efc11202935f2e9639bef1f",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000043-7E0D401ACB",
+        "case_seed": "73dce564e3f2852dadf8311d949f37bb72b29d1155ce84f911bd4d9b6cc8570c",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000044-C96ECCB605",
+        "case_seed": "696a0dae45454613a3e35f0f2d328e638e0b0f2a03a45c01ebc509276b63a7d7",
+        "input_sha256": "b28ee0bca18303c626f7eb0d3738bad15dee22193696d64966a2322bd244a4de",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000045-AF78C27412",
+        "case_seed": "db5c70229d0f6cdaf7008d1d6db54b9568364ee4d5df1c04c764ae23d9342113",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000046-18CD12A138",
+        "case_seed": "c3af124137e35f26d948f4f53a1da3efb44c8894cbf291d6191f82ce7cbf892c",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000047-18F87B5D87",
+        "case_seed": "f459963628953d60d0132d5534a9287d202d6d8b229553af19b6124b4946accd",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000048-E9ECFE2B30",
+        "case_seed": "43bebab8b74098493663d0640911433bc929549bba04dd2c441c005601169531",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000049-16403FB307",
+        "case_seed": "476b533b4edf1e32c763e377a5eaa38946781ff1ae1afc70e21befaf57cd8021",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000050-C3F8D69D54",
+        "case_seed": "5185f9ce6d149e38e7e6d1b87df9ff998559d9458e6c1f3b41e7cb6f8195a5f6",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000051-6EEEEB5DDA",
+        "case_seed": "6497f0b38d07d69f6ab5b911071522071c970dc7fef5c1d1d0de5f3b5bba2c5a",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000052-9DB767D21F",
+        "case_seed": "4291d1598f4da52d471878823e00f2e2414d28afaffffd428d37bb96ce677bf8",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000053-78530F49BD",
+        "case_seed": "18b9ff5eda25188525e49ef500ec6a6b1774798150b92585f78bad94279dce5e",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000054-610D2A973F",
+        "case_seed": "c7364374e9173162bf0b3b1d79aed0f9abbc4965ce81bf2a846b2b3488917358",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000055-BD2A977402",
+        "case_seed": "346cc6cfe0f66b3c9b5bd4873ec6369127073e60bb548ab725e743dd1b920c91",
+        "input_sha256": "22d35604f119d05cbc6ac282deefa21f04b57f0bd5e9bf5c0b479df997f8764b",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000056-4E102EF0B3",
+        "case_seed": "a6373562165552230bd41b5df4dcebb3a092784defc07eff30b6403f29dcc4ad",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000057-78121FB33C",
+        "case_seed": "81304fa792887ea8fa2090da8164c69c9f90280aa487272bf593d0fc346ed730",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000058-5228EFEB6F",
+        "case_seed": "648f2b5bba0693f153b32957a2e01a6e868192a397fa7b5cf3cd1e539ed54718",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000059-774808DBF8",
+        "case_seed": "47bb3dfa8f2a8cd6c73ca06fce51aff865bb61ee5e1728f14cc1974ccb75482a",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000060-D017150521",
+        "case_seed": "d47755ce08f627b1c6540c936e4b46a16a2471cd75cb6256f24e5001b2d44911",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000061-39F9AF845A",
+        "case_seed": "618158b7a1f8a44b674861d335e7a63e2664145187cb4b00a126b7a843e987e8",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000062-E7400E1A67",
+        "case_seed": "9b072c42be828ed835eba17720cc0ec4a8214cfaaf3a7998c85a65c6cfdd37a6",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000063-3A88C4F662",
+        "case_seed": "930ba44a56d48e3250cf3c1d88a84a8b9c2ef22a594867021809fa2fa4af3459",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000064-AA8216B249",
+        "case_seed": "7e8315e6c01ef91e8b84347f04e5e65e5043b90d8563bb14398d4cbae16d9939",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000065-005C0B9808",
+        "case_seed": "4526e3d3331a54cbff0cc59df4fca090958df494d39c99992e5f8ce1585ae1f1",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000066-AAB9F6E9B8",
+        "case_seed": "5552a26ed7df289f95592f613aa28bd8a1d91abeb1e2d7ad1aa8f2e9480e66ca",
+        "input_sha256": "aff480e1df849f81242080472637f73ef843f6944e49461c3e1274428f6c9b70",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000067-575252CD46",
+        "case_seed": "7b4e0779df7cb08d788a59fca0c54d344188450ff6856bed45b7f5ae79ec99de",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000068-5F89E1556C",
+        "case_seed": "113931bd839f51b26bd3483f43e1a280738f35d94ff31e7242cdb71da797c41a",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000069-F9C82EEB5F",
+        "case_seed": "b2ae57b8674e3a49ec91a74f06a818ce4cf95f7113ad18084f9b797350b0494a",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000070-EFF697A9AA",
+        "case_seed": "b61e0d60d5c8686e5b2b57e1c67be7cc8b4286018752895bb8e9662a61facaaf",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000071-FFCA2BCA8C",
+        "case_seed": "0171875f9bfdcb2bc40ff42bc3da6832e4eca6a40ac815cc98706111a5fcdeb7",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000072-033D3949B8",
+        "case_seed": "16e020ff8f5debf605d4269f6c7f9776a0f630096c53c13243653c4a3e1119af",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000073-08FE2CB061",
+        "case_seed": "56c79864a89ea52cc7594a8e334736a8fbf712f9f96a71454130d254d09b381f",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000074-92A9C54838",
+        "case_seed": "df7cb363b86e9c2fce29b8817e6f754ccbcf637b00fc6858382d008099fa1ca4",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000075-DFCB7951ED",
+        "case_seed": "99dc0f7e8d64748309e7de3581987a82de58b818137ff23df5a853ab1c197d52",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000076-81F4B14EA0",
+        "case_seed": "9406940c1821dc55a7525e0356d3ca895b0d2e9eb3c5feef0c25dae05e747849",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000077-11D199C80F",
+        "case_seed": "35c37ae92586aa97d8b5cd7e1ba04579121b2426696b45e262f22c79f396de72",
+        "input_sha256": "56094149428da51793072f787401c56e660b28aece80b96941ea8314a28178f2",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000078-E75F7F2BD6",
+        "case_seed": "25ef3510a34864ebe70662dff943d0f0a2a44bb36e73c7672333e2d6374d313f",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000079-E6407B6D33",
+        "case_seed": "52f6d82555d7a4b3efad9912dcbeca411554436e00270f15286c03d68cad0e85",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000080-7F330972B8",
+        "case_seed": "a70023b50363b77799d248d0144999dc01122e5b2e38f80ba2dbdb34f27187eb",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000081-83342A6E5C",
+        "case_seed": "6c63ec38f8b44fd40bec255326fb2988ba24df23c4361299de77a0677a7134e2",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000082-9EBA3A7173",
+        "case_seed": "68d7d83fe602a6ae5469c135950ab62de62f21f1df0db42f0280915cec087796",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000083-C9922A89EF",
+        "case_seed": "563479ed81f7d25ec62e15711a5b7132420a25264ac86f99fd68fcbd3715f1b7",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000084-A122650BC4",
+        "case_seed": "c41bd621253e3584625b8b64f82d8270ba4439b2846255ca272c4db0567a8d95",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000085-1A15DCDE15",
+        "case_seed": "7a4f0b0e63db38a73a635b4dea34cd1a3b2a66e2983c3121eb411e310a1813e9",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000086-0484A60A47",
+        "case_seed": "cb39265a660af2a19bfae1a6e740f656f3fd0a4a18e05865d76d94301a406f4d",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000087-2F88E119E6",
+        "case_seed": "af0f9ab6151cf8449dbba5d4ece077e230d55867659032b362cb99459dfa29a9",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000088-CAFB9C83F0",
+        "case_seed": "804a8a7bad5e9142f926e6fb7d26c2a795de4531bb1fe0780643deb13222168a",
+        "input_sha256": "90c516a57844ca37d25395662d8a0c14def4f019d66e8de8062791465998fa33",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000089-99DD275E54",
+        "case_seed": "ef7eebb638cb6d0e20f1739889c1f4c56294bf63f0ee56d5080fd8d0e3bce056",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000090-E403D482EF",
+        "case_seed": "ea929f32241a93074e97da382e61462578b494f959361dd7dc838721741dcd56",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000091-2AFEB94826",
+        "case_seed": "051d1f9721678f64891e63220c0bd9fd423e482f8844f44e55be672d8b4e377e",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000092-54A3606E38",
+        "case_seed": "5a482b5d2320b3f88463c02388f4f804ada28792834c891c1a03fd85bb10cded",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000093-D205F41638",
+        "case_seed": "c76d129025fa360dcf534cadaa8f209c3493fa8431482e89c4fcd0ce36f1885c",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000094-01AC5FBB7B",
+        "case_seed": "8d6d96eaf1972333842896cb21dc9b89319e9d65949a75d6858e1ed5bf7dcf73",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000095-21752DD764",
+        "case_seed": "2a313d4c428dcaf3a00fa56ae0d7507c3b96f2418f8110f57c49265cb4322a8e",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000096-7429BFCB25",
+        "case_seed": "85bcfd10bafac37f0a9f74a87eb0d3ce93cb0cd051b4e4faf19b73b68a0c3ca0",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000097-AA1C01BB84",
+        "case_seed": "8599e17b5df0454c572e16e474d2e962a3c21951a7707fb55acb5d1deb60d713",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000098-F5D3AE23C6",
+        "case_seed": "ac1ae73c875113d7c8582822a7fc81c437bb21a6018c9d6ad4a4f9285c7bbac3",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000099-6E3AB49A1C",
+        "case_seed": "c1fe0cd58e0a20c582a72940a383da54669910224879e16391e61bcd03b7ced3",
+        "input_sha256": "d985eb32f309e09ab34bbf78d8f96c9e790bc3f4dd5f61f6f030cf115de6637b",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000100-E115F0C024",
+        "case_seed": "b736d86dbe2a3bc090953fe1b4f0c1a15e903b043ed325b9379c84c890b041ba",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000101-A4E211B885",
+        "case_seed": "a743c60a9715e6f2d40fa2e306340a5f60ef96f69c0b9fd3caab6c98f306a056",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000102-BA4A43A08B",
+        "case_seed": "834fb40b4e081e0c98e5fa08ada9c2048c0a3e7c23d560e53743e12cd91b0b8b",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000103-33420C5208",
+        "case_seed": "61e73999c887e61c18c849fc6802c5bc4148f04830187762885751d7dbacd731",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000104-3CDE2C0197",
+        "case_seed": "d01cf9d69178285a557ca55e5ebe553a3b10bd66e9f53f878d639501af3b714f",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000105-48D9C09DCA",
+        "case_seed": "63472cb002bd95d4a2575643f4695d90c648bbfecf954e4697961da26a3de2ff",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000106-3105DF98C7",
+        "case_seed": "7523e650263a677dcdefb8850aded36162d07c5f5a8392550bab6118bb544303",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000107-89E737EAA6",
+        "case_seed": "036ada643730124d0496055aed184111d4ab0202ebe05a451656ea6904d7e8cd",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000108-E54C6CFB1A",
+        "case_seed": "cdc65fda13ab237c77fdac7f4ca76380d982df94562eb1e5c792a3f7a0898bfe",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000109-9528B8B009",
+        "case_seed": "2fc307205301f4dd0b868e4f0b52e7966b6d1b5940810b6e1b5675902264e007",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000110-CC5554E807",
+        "case_seed": "1b42f01805d41bb81f7157e58968017c8cecf669d117738aa2990550da6aa0d7",
+        "input_sha256": "c63af75b0d905709f7c80e6de26db4368283f26dabbb95eb573dcba783741d97",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000111-A8E683E20C",
+        "case_seed": "a0e32fcc6639df56edceb82c8f97beb57092528975715e8a111f1bfb61783b75",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000112-EE960B530C",
+        "case_seed": "d2d4053335d7fe6cdf2e6dd73004e7f10063c891f5f4649452d6350708e46641",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000113-B7FEA88859",
+        "case_seed": "a695d3c8fd97cea012cf51a16d45a81791dcc8f36b5c3e2ae7a74fad9b891393",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000114-1CFCCFC0FE",
+        "case_seed": "3469609cf68ed003dedd56d815f07e5f7cd272919508d930c0a7f30d5d6db2d8",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000115-7EFBED39B5",
+        "case_seed": "e4641ecd9ea9383394c91c435ed8bc6834ab0f513730fbed87c936d5c49f8578",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000116-D9F77D8F7F",
+        "case_seed": "43087b3a9b450b7712ea2251b8293c8270dd6d9d41e67cfc6171075d44e893e8",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000117-2B8BF026D3",
+        "case_seed": "3cfe3e45576b004fb5b05bbe6cfa4639b97a2f547d0dcb1b701d31b079f12662",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000118-D4AFB59FF2",
+        "case_seed": "8537e7e3a53f0c4fd810d9c92c4869df4553cf1491401201ee884e6575b75c07",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000119-A56D7EFE78",
+        "case_seed": "ca4403748dda0f100cda84e9cfe66579e353c9fbe8eabb839a2dbcb47c804f68",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000120-080346FF6F",
+        "case_seed": "1c2ba5fcc2a095a1bdb420ba3875e127c8f264de47f08a4308af1da7e21db4a9",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000121-B6A44AE773",
+        "case_seed": "a1bfe47686c506e921d31c5d3e09bf1a2c36e4983daea089ee2684fc8b69c9f5",
+        "input_sha256": "676c3049871ebea2d49c5ac84c7714659916a91e95b6a9408985093f281cbb09",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000122-FAC1B2F58B",
+        "case_seed": "7a9491f8f9417a282bab130694df4baf97bea764f2719bf529ef4d2a63ef0352",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000123-FBC5C50416",
+        "case_seed": "beefd560d596bfb170caf09aa7437525d0d68f0fc80b70300d7fc7aae0187bc8",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000124-9E619EE7BF",
+        "case_seed": "154eb53f06e041f7c42bcfbe555738fb0131da1c3201d6f683a62a211fae8cf2",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000125-C6FBC1BB35",
+        "case_seed": "4450597aa8d982ef03eb30fd111461a915a6c9416673c33e6d4fff4b1a611593",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000126-F1FE2B6C4A",
+        "case_seed": "8783a0394aba38674119ea651321a3f7c4becde5b710042c9c724dd4ca890a74",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000127-65ACB25976",
+        "case_seed": "5c86fe3cedb49eef1e0813b1fa98b3452fd080cf7248b8b724f7af6e41fa9a68",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000128-4C13D8CD23",
+        "case_seed": "4764fe6f57bf08533088ac955018e8b527a5209e5638e39b77a8a822fead5833",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000129-A55023D777",
+        "case_seed": "e4874d5df41c4ee994aed9de6de4b4c808d82b37f81c98b0cc4863c434002c70",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000130-3AB93F1E8F",
+        "case_seed": "f8f01d8637f103cd7b0b799772da800aaf5a4cc5d051e105e2f1e04f4cefd88a",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000131-1EA3B144BB",
+        "case_seed": "88ea6b66e405a7cefd2adeee66273d6d6150bc9eee170ac42da7c3ae96b54f8d",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000132-0AA62EBB28",
+        "case_seed": "ab98e3ebbe26cce86e7079b67008301de49034f1d426cd90317680c37ff6cdf8",
+        "input_sha256": "c49c7a0ccb2b555904ac7641f430f00f740a172e1c2e82e633bdd66ee483ed75",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000133-835E377BDA",
+        "case_seed": "b8c300f8eb7a8917af4130e22c01fd4a54f78df869658a041ac90ef7b21dcb8c",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000134-900DDF2EA8",
+        "case_seed": "47705c5eeeb46b105b2a14a47859eb27862ceee4d07bdbe8792249c92059e3fc",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000135-022B47B41F",
+        "case_seed": "ff19953eb5cc0d4d68e5510d95db6c5f4cc4c8062058e1ef770fe8e94e6a82c0",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000136-E38CD4CCEE",
+        "case_seed": "214122ce3389444513a707cb6adc4cdd55fa7235fec4edc37e82f5b864a32e82",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000137-1EC8AD7465",
+        "case_seed": "924d90b14676b7607be2302c1c25f2bf59740dfa23b3cf79bc3c8b0c64337627",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000138-91D9450C26",
+        "case_seed": "bd4ed2860de5eb13cc49e6de8927ac966193f587e2350f784cb21624cc1d2033",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000139-8EA2038ADB",
+        "case_seed": "e0d4f28660c88e97d955a22b47e0ca5c30469b809ae66c3342a5a7286130e450",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000140-209B42437A",
+        "case_seed": "f38049ba0d7e76fd4344f1707e40c99bd2dba6e16fa62f537d6c8700e7872a71",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000141-EF86A8F0A4",
+        "case_seed": "8a4f56a1e0fe9f986e957413da6a2fe1d54285bccabd1cf90cceb0384f091914",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000142-3E6903325D",
+        "case_seed": "d943070e748086b1ce0e9f9c021cb7dfedcbc8e15366f67ca310fb98b6631dc3",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000143-9BC8B720EF",
+        "case_seed": "4ac692375baa0658b8a489126420ad54044154f2987ccc0a7c316c2ffd782d39",
+        "input_sha256": "fe0866efb4bc6bdfe3665c5de0fe5f4c4eeb3257c0ba1dbfb941fe950907cb5f",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000144-285770B53F",
+        "case_seed": "3b33871bc564497692c05045c7387095753065dd77d99c18b4c3ba49f8323055",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000145-443EA86972",
+        "case_seed": "ff0c48af83ec6f89cd9f899f2ff9a3a29a8ed6b698e974b9d513a01626c1eb14",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000146-AEE5809F53",
+        "case_seed": "48a0036d7453b3c349d5a4a197ba28d245cab2512c90eedf8e9125e02b93a7bb",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000147-9A7C465639",
+        "case_seed": "b7bab6fb4bc598981b93ebc3383231c38b782bbc1b568c9e6410165a8d1e4416",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000148-39CFDDEFB7",
+        "case_seed": "1479ad681ee211636262fa64900f3a352985cf8a0366195019c48bcecaa7761a",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000149-947AD5FBC8",
+        "case_seed": "2b34fed000f4163942a70a56bdd44cae848fd81bb1141cb37f1e2ea1fff1cf18",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000150-9C2E881DB6",
+        "case_seed": "71f2af3f8dff9a34bda05a423756532c333b145387882929b950a79bf0f762f4",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000151-29DEA6F750",
+        "case_seed": "3f8fd2f8704ae2a493727cc5ea15356390f95d3782b57353526aa998fbbe3574",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000152-2644E402F4",
+        "case_seed": "94dba94571c9b2826e26c1dd05c87e722cec68e049994a427ea5078806d10718",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000153-0A78183B60",
+        "case_seed": "639364b04f880c10ba4e38720c3a8752660ea6cb35c21470c837ce35a1b45fc3",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000154-0DE5A589BA",
+        "case_seed": "779dfb4a4ce176d9ae3ace1f4d28f65d5def3472812db1fad784c93202ea7853",
+        "input_sha256": "dad049b5ff689e3cdb02a42bb7e931b8ee2a42013dad416417029359906fd466",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000155-56827623BD",
+        "case_seed": "5074d76e1a9d38e1f0e46d97980da86d7d4c2a772b5b07521f4421673ad840b9",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000156-B11C840FA0",
+        "case_seed": "108cbaf9f29760d81b3955af39fdb84b1c4a82a09d4803e253de06b4d2eb9cdf",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000157-D3BC1C9A15",
+        "case_seed": "d66c60215f6c4248498402ca1f2d51dfb975c9e525a2f8d5ab363fcc93f6ebba",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000158-C42334738D",
+        "case_seed": "3f1236943ca6e9b96c29df7018e3492661cce302163686498239891b686883da",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000159-277FFE2B65",
+        "case_seed": "0b4941c5cf45ff67f89d16589279c67c175aadd3f6da8d40f4e81302bc542f8b",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000160-8D953690B3",
+        "case_seed": "3933791045781b83f26c4b847f752bb301412b7c25703a486a2682ecc2338e7e",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000161-0337E6BA0B",
+        "case_seed": "380bb461b823848e9750e0b2e03e51cd16e0e45e7ca4e90c27aa8831165bf82f",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000162-EA56542552",
+        "case_seed": "1824a82fe8b4ef64087bdc2f874483933c5e3698ffe44a1985ac6e6ee02585cb",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000163-0837C18AAB",
+        "case_seed": "9deb983e11a6fa7a22c594bcc2c080067db24f8aded45eabe07ec21c8cd03b86",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000164-73D703ACE8",
+        "case_seed": "bdd56210479a996b733a4558620bc3ed2c1af561966461b216d0d882cd8af230",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000165-32C9DA525C",
+        "case_seed": "33485d1fab7c0e135cf5f2dd256d83c76374e426103590ab63f2850b5a4871c8",
+        "input_sha256": "5790c060d46c35032962cbc62f6612b530b306556529c466fdd0ccb1b1170aba",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000166-EB94104841",
+        "case_seed": "815dc0721a834af67ade8d239b5fda735d86677436681192ee2887a2eb5e4aa7",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000167-293DFA4559",
+        "case_seed": "9781ab5dc70d23f8714dace287c3fbda3d44a18a9975471726bd24746f03a0a2",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000168-726D4DA8BC",
+        "case_seed": "6ee62e3b3de54b66989a5f451d9c4e54c0a03d6bcc877e174a74f530b1191378",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000169-CAC594F073",
+        "case_seed": "9a46a679b05bb77616d80061f3f98b5e6a660f1a7788bc2fcdeb680f3a3d6952",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000170-1C0587C211",
+        "case_seed": "bc0d2433c3e95e6e5f1bf3ca2de60c00ea6129ed931c49e254346f92b2939323",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000171-E321763317",
+        "case_seed": "9ae6e831f59889af553d3fb61972f26a47d80475d164194f2ec6ca0935981213",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000172-73359C11FB",
+        "case_seed": "24ea7eeab151b63d580d29d9dda93af4ea45b4245b8fde45a06452928b15e3f5",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000173-26E3D4F33F",
+        "case_seed": "f09884cc3213d6e475a81433c9bea6cdbf83fff3611cd8e24d29bbeefed86eb0",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000174-0D9808E254",
+        "case_seed": "305995356c5749d8d7f1c86c4552932260540d3560641a995adbb5745ce4b6ec",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000175-4F67D0E571",
+        "case_seed": "0a54869e1448578c8246185ac6f8533c4cd118875c5d017c811ed1c79f3efc74",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000176-896E78654C",
+        "case_seed": "43777cef929ba2d55bc849c60cea6c718bbc65150044e505b74afdcf433108bc",
+        "input_sha256": "c7375c996f0f30a387893f3bd97ab0750951b29edae1b6628a9677c80a778767",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000177-38254B753E",
+        "case_seed": "beb4edf89ee6069be49e05b77d3995b973582571c57f89afa1efdabc1f7785eb",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000178-FBDE8DF326",
+        "case_seed": "5c32461520e528dba2114ae5cd5d49fa67befa08db514b9d7f5898687746158a",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000179-2C23C80695",
+        "case_seed": "28d268cc498077b495343eb69485ed67a98a8210e3b43f168132bd89f51a4f6c",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000180-A73775DF42",
+        "case_seed": "7813ed31522d632f39b7e72be66fbcee29830171056f79050a837b448e0a3283",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000181-31109EF572",
+        "case_seed": "f818e5907d42d444a87f740d881c73fd651801327fc9c9db6788f4461b3f2bfa",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000182-B200A2BED6",
+        "case_seed": "951017a388f184de176e1cd26f10b9c0c5b72f24f0b42136e9a40e2f2e1bd1a6",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000183-9CB1261A80",
+        "case_seed": "15b55a540a043357396651ffe13c83e6a80354a190cf1731f236d8f389880158",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000184-1075540B29",
+        "case_seed": "6f3eed347aa827046dfae0a45325de52f516cac825ed1f17256b890c8bba56d5",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000185-0C4F09A51B",
+        "case_seed": "38b06c0a16ab711ab6b2ac5a356cd25f23014eba8b03fa0a219c567728274ef6",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000186-1E54CD6414",
+        "case_seed": "61c5fc72d0f1c065b10bb9a60a13a3ac664b5076e15f193585b7e62707359807",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000187-26F74F4532",
+        "case_seed": "e4d6610a4a36a8f7ae8e36c05b0e0fe70ce2e41a7575d597c095a1f125fe5ebb",
+        "input_sha256": "03f74efc7bf3253882ca3ae1df490f3a97490e3c36eddca878d157bbc5c585a6",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000188-37014D8D1C",
+        "case_seed": "91674c786755d9efe289639b0c7939aa2ccb8123e794716e56f451f4799d97b3",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000189-6C14CB6A7C",
+        "case_seed": "ebea908ca2afa994b061f3705c444df72fef2f76d9326d195d98a025161fad8a",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000190-6EC1BD8381",
+        "case_seed": "881d528664d0489c209566b001a6bcbbb14049c5213fcfdeac0ab81ee9b35f09",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000191-E786780DE9",
+        "case_seed": "f8f50f81cb6cdc94f3ee3b2d7eed86bce940b7829b1dd060a581acc4a846555b",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000192-AA224C5B21",
+        "case_seed": "ea8afbe23687d378b98108bbfd1cfdaad94f68dd2cc27b62b29bc6e218b31ff7",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000193-7A2D8F992C",
+        "case_seed": "8ece097dee0096d76ab60cd7e4801c6eb7237499b9970a81a2833441071ae555",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000194-989FFD4EAB",
+        "case_seed": "e439f9fa0b09e1994d3afbf261bbc6934811bfcc637cce1b1100efbe16533997",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000195-8DA3E5116E",
+        "case_seed": "1bd631e6c33e145817f99cd1b2aafced5923427f0c8a5339484f5160175ac2ce",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000196-7B44AAA06D",
+        "case_seed": "26595d4223c3d8f6c9be413c21fe77b6034c96740ab3fd2a9a01fc7ae77cac65",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000197-498BC9DED5",
+        "case_seed": "1554650567c2a71ce13cd09cbcfde49fa2cf561c720b32dd93bdbbce99643c79",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000198-439D435495",
+        "case_seed": "095e63e993615bc564d715d425b536f0e2bc5832a9db25ae17b7398c56c80af8",
+        "input_sha256": "d82083386a3d1b6c423e2944ea0eec8942086cc8cd1c61cb14980e805d1e6db2",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000199-84172555AF",
+        "case_seed": "8379916522aefac20f845593077c7d330ce72a3d4a105e59f57ce22480171e1f",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000200-BED30A8C20",
+        "case_seed": "fc56a576d2f80d721eeef3bf7b27e96305fe143d7acae36130c64b99c71fcda0",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000201-175B2F6182",
+        "case_seed": "31b8d53409db4574226dd4358762532c1c01cfd39f346667c0746d5dbb2b337a",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000202-C0D92F1719",
+        "case_seed": "55eeaa57ecc3e7337aecd355c769b8234afaa2e61e8f25a3fd6892d3f4793b6a",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000203-82A8D1B498",
+        "case_seed": "0028077923fe4a0807d47de671c347c8a4f55e0f88777df61ad53dc7a2c85a06",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000204-DD0C3DFE3B",
+        "case_seed": "2456e40f3a2fcf7512bc5082182d7656445146e43ed3fda3cf8f8fc0f940a1c5",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000205-999D5B89DF",
+        "case_seed": "d4ec1749e8f202e393aa47275fadf2e89788fb814bddc4841a9d53958f783089",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000206-98673EFB34",
+        "case_seed": "8749e04e514699b7211ebe6b0e379eb823ac54a5968752f290dc949db331831d",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000207-E845FD5FC4",
+        "case_seed": "05035a66d88dc909469f3de2b7424392a34b23407c23d15c5c4c483237484864",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000208-2D4C27BE61",
+        "case_seed": "8b1018f13565d6e4775b85068ec43bc49a29f60aff554d8465b4f51bb44ff4d3",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000209-5886D3B3F9",
+        "case_seed": "acedcbfc50d19922dd112729ebe03f99ad2c6c36e2f8884e5ae8e0a628d94a14",
+        "input_sha256": "25d911d5b542d8fca074aa05a5950571fe92708442ef87154ab89dc32679b438",
+        "target_id": "python-reference-kernel-v04-v05"
+      },
+      {
+        "case_id": "OW-RAND-00000210-0F69C1F61B",
+        "case_seed": "fb45b17280785eb3115e1145a9a027e37ea259be5444323e61bf59b7ea48ad53",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "phase4-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000211-310A4D1B59",
+        "case_seed": "a12fc6169757ff7fa12bd3e839c15545fd1cacd649db1b309197eb6d34e04818",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "phase5-bounded-interpreter"
+      },
+      {
+        "case_id": "OW-RAND-00000212-8903EC0D82",
+        "case_seed": "d8e3d2e1a20932780ea22b50fdabc09530f20de55e6efa907923cc4a280cd7d1",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "js-semantic-workbench-v054"
+      },
+      {
+        "case_id": "OW-RAND-00000213-0FCC551276",
+        "case_seed": "6e41de383c5f46192a3c01394706c3d9e1bbcae02490ff55782fc4cd57b2100d",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "python-native-semantic-models-v06-v14"
+      },
+      {
+        "case_id": "OW-RAND-00000214-6FF80DA695",
+        "case_seed": "267f08f19913a70e03edc7defeee702cc1f39f3ba0e8b8fa9fba68ea40e90eff",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "python-usg-sem-document-adapters-v15"
+      },
+      {
+        "case_id": "OW-RAND-00000215-4B46876799",
+        "case_seed": "d0c05081a38a394443fc1595b663a639b79cf976e1462731ec86208703b72667",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "phase2-structured-semantic-reasoning"
+      },
+      {
+        "case_id": "OW-RAND-00000216-7B895E01A6",
+        "case_seed": "c158ee0d7ae25399b307a52e46791a813375aa9e193a03a21c227606b6edd6c7",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "phase3-canonical-sqlite-store"
+      },
+      {
+        "case_id": "OW-RAND-00000217-23702A7281",
+        "case_seed": "02db895b6008e16c7c3832caf1a357cc00b4a8a426beb31f870d6b2e7ead856c",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "phase6-candidate-expansion"
+      },
+      {
+        "case_id": "OW-RAND-00000218-8C87376996",
+        "case_seed": "5657dd475227e84bdf7455b3dfba0fc12ebb0d6c8603a6c56b1b5da31e6dba93",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "kernel-lab-local-api-cli"
+      },
+      {
+        "case_id": "OW-RAND-00000219-5729F01F1E",
+        "case_seed": "e071ae6f14767b604338db9bdd01ed2b16a53b1be7e9c627855573849801e042",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "workbench-to-canonical-adapter"
+      },
+      {
+        "case_id": "OW-RAND-00000220-6BD1CA3FD2",
+        "case_seed": "be3949c6dbf1bd65f882080a91c684690d60a2a07c1737715fc90fcc95ba3a82",
+        "input_sha256": "461774876bb6efabab6e8f490270e697a8d0208cf7d056963cc2ded782969af8",
+        "target_id": "python-reference-kernel-v04-v05"
+      }
+    ],
+    "created_at": "2026-12-03T00:29:53Z",
+    "generator_id": "usg-open-world-compositional-generator",
+    "generator_version": "1.0.1",
+    "jsonl_sha256": "a51a2c249673df54ab98d15f795f539a2217c3c13ea5363c478f86165be40d9d",
+    "manifest_version": "1.0.0",
+    "master_seed": "653852b3101c7589f12ce0f3cec019883c2d24f2ed4d2cc740d7df219f981d00",
+    "requested_prompt_count": 20,
+    "seed_mode": "explicit",
+    "target_ids": [
+      "phase4-bounded-interpreter",
+      "phase5-bounded-interpreter",
+      "js-semantic-workbench-v054",
+      "python-native-semantic-models-v06-v14",
+      "python-usg-sem-document-adapters-v15",
+      "phase2-structured-semantic-reasoning",
+      "phase3-canonical-sqlite-store",
+      "phase6-candidate-expansion",
+      "kernel-lab-local-api-cli",
+      "workbench-to-canonical-adapter",
+      "python-reference-kernel-v04-v05"
+    ],
+    "target_matrix": true
+  }
+}
