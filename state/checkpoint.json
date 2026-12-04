@@ -1,11 +1,11 @@
 {
-  "batch_number": 54,
+  "batch_number": 55,
   "cycle_number": 1,
-  "entry_index": 842,
+  "entry_index": 0,
   "expected_headwords": 1396111,
   "failed_headwords": 198,
   "failed_pages": 0,
-  "page_index": 1381,
+  "page_index": 1408,
   "pages": [
     "dictionary/browse/a/0001.md",
     "dictionary/browse/a/0002.md",
@@ -1416,9 +1416,9 @@
     "dictionary/browse/_/0004.md",
     "dictionary/browse/_/0005.md"
   ],
-  "processed_entries": 1472023,
-  "processed_headwords": 1371245,
-  "processed_senses": 1763957,
+  "processed_entries": 1499161,
+  "processed_headwords": 1396111,
+  "processed_senses": 1795043,
   "recovered_headwords": 198,
   "retried_headwords": 198,
   "retry_dead_letter_headwords": 0,
@@ -1429,7 +1429,7 @@
   "source_commit": "4abc6b148921005f9ede04cb5a5dfad831b7b58c",
   "source_repository": "figueirego/english-dictionary",
   "source_snapshot_id": "enwiktionary-2026-10-01-raw-244dcdc56868",
-  "status": "in_progress",
-  "stored_bytes": 348240419,
-  "updated_at": "2026-12-03T11:18:01.585081+00:00"
+  "status": "complete",
+  "stored_bytes": 354454004,
+  "updated_at": "2026-12-04T11:20:55.092879+00:00"
 }
