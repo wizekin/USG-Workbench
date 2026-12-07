@@ -1,0 +1,44 @@
+{
+  "append_only": true,
+  "campaign_id": "OWC-NAT-PUD-47845198220-1",
+  "created_at": "2026-12-07T14:45:44Z",
+  "files": [
+    {
+      "name": "campaign-report.json",
+      "sha256": "e1ca8bdac9b985c173f4e40f57d4ec62b6c691f030c6519306a23ab9a6cb30c0",
+      "size_bytes": 24542
+    },
+    {
+      "name": "campaign-report.md",
+      "sha256": "b8466593b16f2c1c81fa878111a0f63c4538186bb586215786ef105b26ae436d",
+      "size_bytes": 7019
+    },
+    {
+      "name": "coverage-ledger.json",
+      "sha256": "2a898928ae39562427a93fac46e6c95f0433a4bb0659a5dacaf6893b3d5df582",
+      "size_bytes": 14775
+    },
+    {
+      "name": "execution-results.jsonl",
+      "sha256": "c71d1944520cac706fce1e99d63813be9cde48bea13e81fb0b38a439fdb88002",
+      "size_bytes": 2209746
+    },
+    {
+      "name": "generation-manifest.json",
+      "sha256": "cec062a82433f88fc3e00b089672c4a9c14dcb93a17bc8b6ab27f88ccc0956b5",
+      "size_bytes": 599
+    },
+    {
+      "name": "scenario-cases.jsonl",
+      "sha256": "1e665b97aba6cf787d6508eb9c9482967a6d7d15ed7721920d0b2cc27ff3ed4c",
+      "size_bytes": 703663
+    },
+    {
+      "name": "score-results.jsonl",
+      "sha256": "f8988b4ba5063a101a6137b8eee2a1de57938bf47b125853ecb0a03cebec5da2",
+      "size_bytes": 434212
+    }
+  ],
+  "manifest_version": "1.0.0",
+  "tested_commit_sha": "af9cf4c804317b57f4463f15b463f62b0c6b5423"
+}
